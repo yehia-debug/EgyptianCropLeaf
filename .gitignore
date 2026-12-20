@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# User inputs and results can be personal or large: keep them out of git.
+data/raw/*
+data/output/*
+data/debug/*
+data/inbox/
+data/real_test/*
+!data/**/.gitkeep
+# the app's comparison tab reads these two
+!data/output/comparison_report.json
+!data/output/comparison_chart.png
+# photo links and licences only, not the photos
+!data/real_test/sources.csv
+
+# licence unclear (from the PlantVillage repo)
+data/leaf-map.json
+models/random_split/
+
+# Local assistant notes
+CLAUDE.md
+.claude/
