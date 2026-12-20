@@ -62,4 +62,4 @@ Splits are stratified (70/15/15, seed 42) and the same for both models. With Pla
 
 ## License
 
-[MIT](LICENSE) for the code. The PlantVillage images used for training are not included.
+[MIT](LICENSE) for the code.
